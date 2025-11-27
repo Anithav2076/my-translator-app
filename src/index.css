@@ -1,0 +1,21 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss/utilities";
+
+/* small custom style */
+html, body, #root {
+  height: 100%;
+}
+
+/* small global styles */
+:root {
+  --bg: #f8fafc;
+}
+html, body, #root {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
